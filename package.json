@@ -11,34 +11,34 @@
   "dependencies": {
     "@heroui/react": "^2.8.10",
     "@heroui/styles": "^3.2.2",
-    "@react-router/node": "^8.3.0",
-    "@react-router/serve": "^8.3.0",
+    "@react-router/node": "^8.5.5",
+    "@react-router/serve": "^8.5.5",
     "@sendgrid/mail": "^8.1.6",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/blob": "^2.6.1",
-    "@vitejs/plugin-react": "^6.0.4",
+    "@vercel/blob": "^2.9.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "dotenv": "^17.4.2",
-    "geist": "^1.7.2",
-    "isbot": "^5.2.1",
+    "geist": "^1.10.0",
+    "isbot": "^5.2.11",
     "motion": "^12.43.0",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "react-error-boundary": "^6.1.2",
-    "react-router": "^8.3.0",
-    "tailwindcss": "^4.3.3",
-    "uuid": "^14.0.1",
-    "zod": "^4.4.3"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-error-boundary": "^6.1.7",
+    "react-router": "^8.5.5",
+    "tailwindcss": "^4.3.5",
+    "uuid": "^14.0.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@gravity-ui/icons": "^2.21.0",
-    "@react-router/dev": "^8.3.0",
-    "@types/node": "^26.1.2",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
+    "@gravity-ui/icons": "^2.25.0",
+    "@react-router/dev": "^8.5.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "react-router-devtools": "^6.2.3",
-    "typescript": "^7.0.2",
-    "vite": "^8.1.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vite-tsconfig-paths": "^6.1.1"
   },
   "allowScripts": {
@@ -46,6 +46,6 @@
     "esbuild": true
   },
   "overrides": {
-    "uuid": "^14.0.1"
+    "uuid": "^14.0.3"
   }
 }
